@@ -1,0 +1,6 @@
+If:
+  PathMatch: ["**/*.c", "**/*.h"]
+CompileFlags:
+  Add: [-std=c89, -Wall, -Wextra, -Werror, -pedantic, -lc, -x, c]
+Diagnostics:
+  UnusedIncludes: Strict
